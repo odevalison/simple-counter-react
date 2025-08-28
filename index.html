@@ -85,15 +85,15 @@
       const Counter = (props) => {
         const [count, setCount] = React.useState(props.initialValue);
 
-        const handleIncrementCount = () => {
+        const handleIcrement = () => {
           setCount((prev) => prev + 1);
         };
 
-        const handleDecrementCount = () => {
+        const handleDecrement = () => {
           setCount((prev) => (prev > 0 ? prev - 1 : prev));
         };
 
-        const handleResetCount = () => {
+        const handleReset = () => {
           setCount(props.initialValue);
         };
 
@@ -103,15 +103,15 @@
               <span className="counter">Contador: {count}</span>
 
               <div class="counter-actions">
-                <button className="button" onClick={handleDecrementCount}>
+                <button className="button" onClick={handleDecrement}>
                   <MinusIcon />
                 </button>
 
-                <button className="button" onClick={handleResetCount}>
+                <button className="button" onClick={handleReset}>
                   <ResetIcon />
                 </button>
 
-                <button className="button" onClick={handleIncrementCount}>
+                <button className="button" onClick={handleIcrement}>
                   <PlusIcon />
                 </button>
               </div>
@@ -124,7 +124,6 @@
         return (
           <div className="app-container">
             <Counter initialValue={0} />
-            <Counter initialValue={5} />
           </div>
         );
       };
